@@ -1,4 +1,4 @@
-- 👋 Hi there! I’m an eager learner with a passion for exploring new technologies and ideas. I pick things up quickly and love            diving deep to           really understand how they work. I’m a bit of a perfectionist — I enjoy refining my work until it feels just right. Always curious,            always         improving, and always excited to learn something new.
+- 👋 Hi there! I’m an eager learner with a passion for exploring new technologies and ideas. I pick things up quickly and love diving deep to really understand how they work. I’m a bit of a perfectionist — I enjoy refining my work until it feels just right. Always curious, always improving, and always excited to learn something new.
 
 - 👀 I’m interested in coding, reading & travelling.
   
