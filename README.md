@@ -2,9 +2,9 @@
 
 - 👀 I’m interested in coding, reading & travelling.
   
-- 🌱 I’m currently learning about game development (mainly Unity engine).
+- 🌱 I’m currently learning about AI and Machine Learning.
   
-- 📫 You can mail on my email address to reach me - preetigurchan@gmail.com.
+- 📫 You can reach me at - preetigurchan@gmail.com.
 
 <!---
 preeti-gurchan/preeti-gurchan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
